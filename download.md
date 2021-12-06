@@ -1,0 +1,2 @@
+# Welcome to the ACM-2-Texturepack-Download page!
+You can download the newest version of the texturepack [here](https://github.com/ChaosSquad/ACM-2-Texturepack-Download/raw/main/ACM-2-Texturepack.zip), or older versions at the [ACM-2-Texturepack github page](https://github.com/ChaosSquad/ACM-2-Texturepack-Download/releases).
